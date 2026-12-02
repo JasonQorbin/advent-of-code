@@ -57,4 +57,17 @@ int main (int argc, char** argv) {
     }
 
     cout << "and the product of the ids is " << product << endl;
+
+    //Part 2 of the puzzle:
+
+    product = 1;
+    cout << "The 3 least common ids are:" << endl;
+    int vectorLength = idVector.size();
+    for (int i = 1; i <= 3; i++) {
+        pair<int, int> item = idVector[vectorLength - i];
+        cout << "ID: " << item.first << " | " << "Freq: " << item.second << endl;
+        product *= item.first;
+    }
+
+    cout << "and the product of the ids is " << product << endl;
 }
